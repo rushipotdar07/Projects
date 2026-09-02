@@ -5,7 +5,7 @@
 - Student-Registration-portal
 
 ## Private Projects (Code Confidential)
--Kukreja jewellers
+- Kukreja jewellers
   www.kukrejajewellers.com
 - Renuka Travels
   www.shreerenukatravels.com
